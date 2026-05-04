@@ -13,8 +13,10 @@
 
 ## 安装
 
+从 GitHub 安装:
+
 ```bash
-npx skills add liuchengtu
+npx skills add xiaoyeruhua-77/liuchengtu-skill
 ```
 
 或者从本地安装:
@@ -22,6 +24,8 @@ npx skills add liuchengtu
 ```bash
 npx skills add /path/to/liuchengtu-skill
 ```
+
+说明：`liuchengtu` 暂未发布为独立 npm 包，因此不能使用 `npx skills add liuchengtu` 安装；请使用上面的 GitHub 仓库地址或本地路径安装。
 
 ## 使用方法
 
@@ -100,8 +104,13 @@ npx skills add /path/to/liuchengtu-skill
 生成的 `.drawio` 文件可在以下工具中打开:
 
 - draw.io / diagrams.net (在线或桌面版)
-- 飞书文档 (直接导入)
+- 飞书画板 (通过画板功能导入后，可继续修改、调整)
 - VS Code (需安装 Draw.io Integration 插件)
+
+## 使用说明
+
+- 图片识别需要当前模型支持视觉/图片理解能力；流程图生成质量会受到模型对原图结构、文字、连线、颜色和布局识别能力的影响。
+- `.drawio` 文件导入飞书画板后仍是可编辑的流程图内容，可在画板中继续调整节点、连线、文字和样式。
 
 ## 高级功能
 
