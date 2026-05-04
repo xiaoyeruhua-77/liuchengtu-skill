@@ -1,0 +1,30 @@
+{
+  "name": "liuchengtu-skill",
+  "version": "1.0.0",
+  "description": "飞书流程图生成专家 - 生成飞书100%兼容的drawio流程图，支持图片识别、文本描述、批量生成",
+  "main": "SKILL.md",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "flowchart",
+    "diagram",
+    "drawio",
+    "feishu",
+    "lark",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/liuchengtu-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/liuchengtu-skill/issues"
+  },
+  "homepage": "https://github.com/yourusername/liuchengtu-skill#readme",
+  "files": [
+    "SKILL.md",
+    "references/"
+  ]
+}
